@@ -1,18 +1,17 @@
 
-
 ## How to run the project locally
 
 1. First clone the repo:
 
 inside the bash write
 
-git clone https://github.com/Tooba-27/your-repo-name.git
+git clone https://github.com/Tooba-27/pomodoro-timer.git
 
 
 2. Go inside the project folder:
 
 ```bash
-cd your-repo-name
+cd pomodoro-timer
 ```
 
 3. Install the required packages:
@@ -34,8 +33,6 @@ http://localhost:5173
 ```
 
 That’s it — the app should be running locally.
-
----
 
 ## Requirements
 
